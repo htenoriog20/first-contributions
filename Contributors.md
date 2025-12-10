@@ -1744,6 +1744,7 @@ sujoy
 - [Nishant kumar](https://github.com/nishantraj06)
 - [Aditya] (https://github.com/adiiiiiii)
 - [skrmgrm] (https://github.com/skrmgrm)
+- [Henry Tenorio] (https://github.com/htenoriog20)
 - [Synthesid] (https://github.com/Synthesid)
 - [Kevin Wang](https://github.com/KevinWangHP)
 - [Siyung Cho](https://github.com/SiyungCho)
